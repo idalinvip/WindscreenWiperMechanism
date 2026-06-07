@@ -1,14 +1,14 @@
-# Heterogeneous biomedical entity representation learning for gene-disease association prediction
+# snake
 
 <div align="left">
 
 [![Paper](https://img.shields.io/badge/Briefings%20in%20Bioinformatics-2406.01651-B31B1B.svg)](https://academic.oup.com/bib/article/25/5/bbae380/7735275)
-[![Demo](https://img.shields.io/badge/Hugging%20Face-Spaces-yellow)](https://huggingface.co/spaces/Gla-AI4BioMed-Lab/FusionGDA)
+[![Demo](https://img.shields.io/badge/Hugging%20Face-Spaces-yellow)](https://huggingface.co/spaces/Gla-AI4BioMed-Lab/snake)
 
 </div>
 
 <div style="display: flex; justify-content: center; align-items: center;">
-    <img src="Figure/FusionGDA.jpg" alt="FusionGDA" style="max-width: 50%; height: auto;"/>
+    <img src="Figure/snake.jpg" alt="snake" style="max-width: 50%; height: auto;"/>
     <img src="Figure/Fusion_Module.jpg" alt="Fusion Module" style="max-width: 50%; height: auto; margin-left: 20px;"/>
 </div>
 
